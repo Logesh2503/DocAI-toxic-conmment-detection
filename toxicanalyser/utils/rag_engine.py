@@ -9,7 +9,7 @@ from utils.document_processor import chunk_text
 import re
 
 # Lightweight, fast model good for semantic search
-EMBED_MODEL = "all-MiniLM-L6-v2"
+EMBED_MODEL = "model apikey"
 
 _embed_model = None
 
